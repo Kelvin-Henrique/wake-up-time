@@ -1,0 +1,46 @@
+# Build files
+/.dart_tool/
+/build/
+*.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Generated files
+*.g.dart
+*.freezed.dart
+
+# Dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Web
+/web/
+
+# Windows
+windows/flutter/ephemeral/
+
+# Linux  
+linux/flutter/ephemeral/
+
+# macOS
+macos/Flutter/ephemeral/

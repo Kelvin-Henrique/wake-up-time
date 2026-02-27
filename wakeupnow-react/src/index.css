@@ -1,0 +1,128 @@
+/* ============================================================
+   WAKE UP NOW · Global Design System (React)
+   Paleta: Prata Metálico · Preto Sólido · Cinza Aço
+   ============================================================ */
+
+:root {
+  --silver-light:   #e8e8e8;
+  --silver:         #c8c8c8;
+  --silver-mid:     #a0a8b0;
+  --silver-dark:    #7a8490;
+  --steel:          #4a5260;
+  --charcoal:       #232830;
+  --ink:            #141820;
+  --black:          #0a0c10;
+
+  --grad-silver:    linear-gradient(135deg, #d4d4d4 0%, #f0f0f0 40%, #b8b8b8 70%, #d8d8d8 100%);
+  --grad-dark:      linear-gradient(160deg, #1a1e26 0%, #0e1118 60%, #1c222e 100%);
+  --grad-hero:      linear-gradient(135deg, #0a0c10 0%, #1a2030 50%, #0d1018 100%);
+  --grad-accent:    linear-gradient(90deg, #c8c8c8, #ffffff, #a0a8b0);
+
+  --bg-page:        #0e1118;
+  --bg-surface:     #161c26;
+  --bg-card:        #1e2534;
+  --bg-input:       #111620;
+  --bg-sidebar:     #0c1018;
+
+  --border:         rgba(200,200,200,0.10);
+  --border-bright:  rgba(200,200,200,0.22);
+  --border-active:  rgba(220,220,220,0.50);
+
+  --text-primary:   #e8eaf0;
+  --text-secondary: #9aa0b0;
+  --text-muted:     #5a6070;
+
+  --success:        #4caf86;
+  --warning:        #e0a030;
+  --danger:         #e05050;
+
+  --font-display:   'Rajdhani', sans-serif;
+  --font-body:      'Exo 2', sans-serif;
+
+  --sidebar-w:      260px;
+  --radius:         10px;
+  --radius-sm:      6px;
+  --radius-lg:      16px;
+
+  --shadow-sm:      0 2px 8px rgba(0,0,0,0.4);
+  --shadow-md:      0 6px 24px rgba(0,0,0,0.5);
+  --shadow-lg:      0 16px 48px rgba(0,0,0,0.6);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100vh;
+}
+
+.app-shell {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg-page);
+}
+
+/* Botões */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--grad-silver);
+  color: var(--black);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border-bright);
+  color: var(--text-primary);
+}
+
+.btn-outline:hover {
+  border-color: var(--border-active);
+  background: rgba(200,200,200,0.05);
+}
+
+.btn-lg {
+  padding: 14px 32px;
+  font-size: 15px;
+}
+
+.btn-block {
+  width: 100%;
+}
